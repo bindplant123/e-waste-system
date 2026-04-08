@@ -1,0 +1,11 @@
+/user_guide/
+/system/
+/application/logs/*
+/application/cache/*
+/uploads/*
+/vendor/
+.dbdata/
+.env
+Dockerfile
+render.yaml
+# We keep Dockerfile and render.yaml for Render, but you might want to hide them if they contain secrets (which they don't here).
